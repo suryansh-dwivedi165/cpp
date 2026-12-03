@@ -5,5 +5,5 @@ int main(){
     cin >> p >> r >> t;
     cout << "Value is: ";
     cout << (p * r * t) / 100
-    return 0;
+    return 0
 } 
