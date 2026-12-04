@@ -12,5 +12,5 @@ int main() {
     }else if(a != b && a != c && b != c){
         cout << "scalene";
     }
-    return 0;
+    return 0
 }
