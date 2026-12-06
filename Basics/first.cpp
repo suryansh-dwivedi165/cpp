@@ -7,6 +7,6 @@ int main(){
     for(int i = 0;i < a;i++){
          b =  b + i;
     }
-    cout << "Sum is: "<< b;
+    cout << "Sum is: "<< b
     return 0;
 } 
