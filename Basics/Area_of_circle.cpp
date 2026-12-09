@@ -2,7 +2,7 @@
 using namespace std;
 int main(){
     // Area of circle
-    float radius;
+    float radius
     cout<<"Enter the radius: ";
     cin >> radius;
     cout << "Area of circle is: ";
