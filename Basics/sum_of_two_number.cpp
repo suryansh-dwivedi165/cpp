@@ -4,7 +4,7 @@ int main(){
     // Sum of two number 
     int a,b;
     cout << "Enter first number: ";
-    cin >> a;
+    cin >> a
     cout << "Enter second number: ";
     cin >> b;
     int res = a + b;
